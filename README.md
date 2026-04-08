@@ -12,6 +12,7 @@
 ---
 
 資料內容
+
 資料包含以下幾類資訊：
 * 房屋大小：sqft_living、sqft_lot
 * 房屋結構：bedrooms、bathrooms、floors
