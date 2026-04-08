@@ -34,7 +34,6 @@
 4.Correlation Heatmap（相關係數圖）
 顯示各變數與房價的關係強弱
 面積、品質、地點相關性較高
----
 
 模型建立
 Linear Regression（線性回歸）
